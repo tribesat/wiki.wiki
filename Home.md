@@ -1,3 +1,6 @@
 # Table of Content
 
 - [Contributing](https://github.com/tribesat/wiki/wiki/Contributing)
+- Languages
+    - [Python](https://github.com/tribesat/wiki/wiki/Python)
+    - [C](https://github.com/tribesat/wiki/wiki/C)
