@@ -1,1 +1,3 @@
-Welcome to the wiki wiki!
+# Table of Content
+
+- [Contributing](https://github.com/tribesat/wiki/wiki/Contributing)
