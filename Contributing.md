@@ -21,7 +21,7 @@ git checkout -b <branch-name>
 
 4. Push your branch to github
 
-```
+```sh
 git push origin <branch-name>
 ```
 
@@ -39,7 +39,7 @@ You branch name should include your username, the type of modification you're ma
 
 A pull request is a request to apply the changes you made in your branch into the master branch. You can issue (create) pull requests on github.
 
-The pull request is the place for others to review your work before it is merged (accepted) into the master branch. Before your branch is merged into master, 
+The pull request is the place for others to review your work before it is merged (accepted) into the master branch. Before your branch is merged into master:
 
 1. It must be *reviewed* and *approved* by at least one other team member (github will enforce this). Depending on how major the change is, it may also need approval from Kelvin and/or William. This ensures that the codebase maintains a high quality and our satellite doesn't die in orbit.
 
@@ -51,6 +51,25 @@ The pull request is the place for others to review your work before it is merged
 
 This way we can write code and be confidently that it works!
 
+# Merging
+
+- Rebase your commits onto master
+    - Squash into one commit with a descriptive message
+```sh
+git checkout master
+git pull
+git checkout <YOUR BRANCH>
+git rebase -i master
+# for all but the first commit, change pick to squash
+# save and close
+# Create a descriptive commit message
+# save and close
+git push -f origin <YOUR BRANCH>
+```
+
+- Make sure tests still pass
+
+- Merge!
 
 # Testing
 
