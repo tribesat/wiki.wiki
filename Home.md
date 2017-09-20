@@ -7,3 +7,4 @@
     - [JavaScript](https://github.com/tribesat/wiki/wiki/Javascript)
 - [Roadmap](https://github.com/tribesat/wiki/wiki/Roadmap)
 - [External Documents and Resources](https://github.com/tribesat/wiki/wiki/External-Documents-and-Resources)
+- [FAQ](https://github.com/tribesat/wiki/wiki/FAQ)
