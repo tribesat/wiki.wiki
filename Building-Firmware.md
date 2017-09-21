@@ -1,0 +1,3 @@
+- Docker
+- Build on push via TravisCI
+- Dedicated build server with web interface
