@@ -3,6 +3,11 @@ We still do not know a lot about the satellite, but that doesn't mean it is too 
 
 We are going to compile a list of different options for each sensor type, and record some basic information about them. Then we will choose the best one once we more about the whole system. For now we are going to focus on inertial measurement units (IMUs) and temperature sensors, because we know they are going to be on the board no matter what. Feel free to look at more exotic sensors if you want though!
 
+To contribute to the list:
+1. Find a sensor chip
+2. Go to the tab on the spreadsheet for that sensor type, or create a new tab
+3. Skim the datasheet and enter the relevant information
+
 ### [Click here for the list of possible sensors](https://docs.google.com/spreadsheets/d/1esHGaLoWZgjCnQpLkwzoGwHIn_805Ob6ujgM1pI0YQ0/edit#gid=0) 
 
 ## How do I find sensor chips?
