@@ -15,7 +15,14 @@ There are a couple ways to do this:
 
 The easiest is to just Google for it. You can also go on [Sparkfun](https://www.sparkfun.com/) or [Adafruit](https://www.adafruit.com/) and see what they use in their products.
 
-The best is to look on [Digikey](https://www.digikey.com/). The problem is Digikey can be hard to search and browse. I will post a tutorial soon on how to use Digikey to identify chips.
+The best is to look on [Digikey](https://www.digikey.com/). The problem is Digikey can be hard to search and browse. **[Here is a tutorial on how to use Digikey to identify chips](https://github.com/tribesat/wiki/blob/gh-pages/documents/digikey_tutorial.pdf)**.
+
+Standard filters to use:
+* Packaging: Bulk, Cut Strip, Cute Tape, Tray, Tube
+* Part Status: Active
+* Mounting Type: Surface Mount
+* Voltage - Supply: Either 3.3V or 5V in the range
+* Output Type: Anything that says I2C, SPI, or 1-wire
 
 ## Okay I found something, where do I find the information for the spreadsheet?
 The datasheet!
