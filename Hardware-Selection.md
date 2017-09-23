@@ -20,4 +20,6 @@ The best is to look on [Digikey](https://www.digikey.com/). The problem is Digik
 ## Okay I found something, where do I find the information for the spreadsheet?
 The datasheet!
 
-If you have never read a datasheet before don't panic. They look scary, but they're not that bad. I will post an annotated one here soon so you can see how to read it and find the information you want.
+If you have never read a datasheet before don't panic. They look scary, but they're not that bad. 
+
+**[Click here for an annotated datasheet where I walk you through how to find the information we need](https://github.com/tribesat/wiki/blob/gh-pages/documents/Annotated_LSM9DS1_Datasheet.pdf)**
