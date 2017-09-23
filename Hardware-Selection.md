@@ -29,4 +29,4 @@ The datasheet!
 
 If you have never read a datasheet before don't panic. They look scary, but they're not that bad. 
 
-**[Click here for an annotated datasheet where I walk you through how to find the information we need](https://github.com/tribesat/wiki/blob/gh-pages/documents/Annotated_LSM9DS1_Datasheet.pdf)**
+**[Click here for an annotated datasheet!](https://github.com/tribesat/wiki/blob/gh-pages/documents/Annotated_LSM9DS1_Datasheet.pdf)** This will walk you through how to find the information we need.
